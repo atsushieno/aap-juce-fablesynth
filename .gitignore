@@ -1,0 +1,10 @@
+local.properties
+.idea
+.cxx
+build
+.gradle
+dist
+app/src/main/res/drawable/ic_launcher.png
+.DS_Store
+# aap_juce_configure's CPM-based JUCE fetch populates this as a symlink into the CPM cache.
+external/JUCE

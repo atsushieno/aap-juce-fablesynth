@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins xmlns="urn:org.androidaudioplugin.core"
+         xmlns:gui="urn://androidaudioplugin.org/extensions/gui">
+  <plugin name="FableSynth WT-1" category="Instrument" author="FableSynth"
+          developer="FableSynth" unique-id="juceaap:fablesynth-wt1" library="libFableSynth_Standalone.so"
+          entrypoint="GetJuceAAPFactoryStandalone" gui:ui-view-factory="org.androidaudioplugin.juce.JuceAudioPluginViewFactory">
+    <extensions bom="0.12.2" />
+    <ports>
+      <port direction="output" content="audio" name="Left"/>
+      <port direction="output" content="audio" name="Right"/>
+      <port direction="input" content="midi2" name="MIDI input"/>
+    </ports>
+  </plugin>
+  <plugin name="FableSynth DR-1" category="Instrument" author="FableSynth"
+          developer="FableSynth" unique-id="juceaap:fablesynth-dr1" library="libFableDrum_Standalone.so"
+          entrypoint="GetJuceAAPFactoryStandalone" gui:ui-view-factory="org.androidaudioplugin.juce.JuceAudioPluginViewFactory">
+    <extensions bom="0.12.2" />
+    <ports>
+      <port direction="output" content="audio" name="Left"/>
+      <port direction="output" content="audio" name="Right"/>
+      <port direction="input" content="midi2" name="MIDI input"/>
+    </ports>
+  </plugin>
+  <plugin name="FableSynth BL-1" category="Instrument" author="FableSynth"
+          developer="FableSynth" unique-id="juceaap:fablesynth-bl1" library="libFableBass_Standalone.so"
+          entrypoint="GetJuceAAPFactoryStandalone" gui:ui-view-factory="org.androidaudioplugin.juce.JuceAudioPluginViewFactory">
+    <extensions bom="0.12.2" />
+    <ports>
+      <port direction="output" content="audio" name="Left"/>
+      <port direction="output" content="audio" name="Right"/>
+      <port direction="input" content="midi2" name="MIDI input"/>
+    </ports>
+  </plugin>
+  <plugin name="FableSynth SQ-4" category="Instrument" author="FableSynth"
+          developer="FableSynth" unique-id="juceaap:fablesynth-sq4" library="libFableSeq_Standalone.so"
+          entrypoint="GetJuceAAPFactoryStandalone" gui:ui-view-factory="org.androidaudioplugin.juce.JuceAudioPluginViewFactory">
+    <extensions bom="0.12.2" />
+    <ports>
+      <port direction="output" content="audio" name="Left"/>
+      <port direction="output" content="audio" name="Right"/>
+      <port direction="input" content="midi2" name="MIDI input"/>
+    </ports>
+  </plugin>
+</plugins>

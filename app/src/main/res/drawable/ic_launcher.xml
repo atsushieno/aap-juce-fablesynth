@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- There is no app icon bundled with fablesynth's JUCE port, so we use a simple one evoking
+     a wavetable terrain, in the brand's cyan/amber/violet accent colors. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+  <path android:fillColor="#FF14141C"
+      android:pathData="M24,2a22,22 0,1 1,0 44a22,22 0,1 1,0 -44z" />
+  <path android:fillColor="#FF37E0E0" android:fillAlpha="0.85"
+      android:pathData="M6,30 C12,18 16,34 22,22" android:strokeColor="#FF37E0E0" android:strokeWidth="2.5" />
+  <path android:fillColor="#FFF2A33C" android:fillAlpha="0.85"
+      android:pathData="M18,24 C24,12 28,28 34,16" android:strokeColor="#FFF2A33C" android:strokeWidth="2.5" />
+  <path android:fillColor="#FF9B6BF2" android:fillAlpha="0.85"
+      android:pathData="M14,34 C20,24 28,24 34,34" android:strokeColor="#FF9B6BF2" android:strokeWidth="2.5" />
+</vector>

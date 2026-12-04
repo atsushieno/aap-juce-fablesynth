@@ -1,0 +1,5 @@
+<devices>
+    <device name="FableSynth DR-1" manufacturer="androidaudioplugin.org" product="FableSynth DR-1">
+        <input-port name="input" />
+    </device>
+</devices>
