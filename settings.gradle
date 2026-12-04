@@ -19,6 +19,7 @@ include ':app'
 
 // Debugging into aap-core: build it from the local submodule instead of the published AAR,
 // so a native fix under external/aap-core actually takes effect (see app/build.gradle).
+/*
 include ':androidaudioplugin'
 include ':androidaudioplugin-midi-device-service'
 include ':androidaudioplugin-ui-web'
@@ -33,3 +34,4 @@ project(':androidaudioplugin-ui-compose').projectDir = new File('external/aap-co
 project(':androidaudioplugin-ui-compose-app').projectDir = new File('external/aap-core/androidaudioplugin-ui-compose-app')
 project(':androidaudioplugin-ui-web').projectDir = new File('external/aap-core/androidaudioplugin-ui-web')
 project(':androidaudioplugin-js-controller').projectDir = new File('external/aap-core/androidaudioplugin-js-controller')
+*/

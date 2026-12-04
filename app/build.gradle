@@ -30,8 +30,7 @@ android {
                 arguments "-DANDROID=1",
                     // Build native code optimized even for the debug variant (it overrides the Debug build
                     // type that AGP passes); DSP code in Debug builds (-O0) is too slow to be usable.
-                    // RelWithDebInfo (not Release) so stack traces/symbols stay readable for debugging.
-                    "-DCMAKE_BUILD_TYPE=RelWithDebInfo",
+                    "-DCMAKE_BUILD_TYPE=Release",
                     "-DANDROID_STL=c++_shared", "-DANDROID_CPP_FEATURES=exceptions rtti",
                     // fablesynth specific options: aap_juce_configure's own CPM fetch (see
                     // aap-juce-support.patch) populates external/JUCE at fablesynth's own pinned
@@ -57,14 +56,12 @@ android {
     dependencies {
         implementation libs.androidx.core.ktx
         implementation libs.startup.runtime
-        // Debugging into aap-core (see settings.gradle): build from the local submodule
-        // instead of the published AAR, so a native fix under external/aap-core takes effect.
-        implementation project(":androidaudioplugin")
-        implementation project(":androidaudioplugin-midi-device-service")
-        implementation project(":androidaudioplugin-ui-web")
-        implementation project(":androidaudioplugin-ui-compose")
-        implementation project(":androidaudioplugin-ui-compose-app")
-        implementation project(":androidaudioplugin-js-controller")
+        implementation libs.aap.core
+        implementation libs.aap.midi.device.service
+        implementation libs.aap.ui.web
+        implementation libs.aap.ui.compose
+        implementation libs.aap.ui.compose.app
+        implementation libs.aap.js.controller
     }
 
     externalNativeBuild {
