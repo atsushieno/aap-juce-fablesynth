@@ -56,9 +56,11 @@ aap-juce-vaporizer2's presets/wavetables).
   `aap-juce-support.patch`: VST3 hosting is desktop-only and is not a
   dependency of the plugin itself.
 - The parameter agent (`juce/codeact`, `juce/source/agent`) pulls in
-  QuickJS-NG via CMake `FetchContent` and talks to OpenRouter over HTTP; it
-  has not been verified on Android and may need further porting work (async
-  JUCE networking/file dialogs, per aap-juce's porting guide).
+  QuickJS-NG via CMake `FetchContent` and talks to OpenRouter over HTTP, which
+  needs the `INTERNET` permission in `AndroidManifest.xml` (without it, JUCE's
+  Android HTTP code aborts the plugin process as soon as the panel opens). It
+  has not been verified on Android beyond that and may need further porting
+  work (async JUCE networking/file dialogs, per aap-juce's porting guide).
 - Native JUCE GUI support (`gui:ui-view-factory` in `aap_metadata.xml`)
   follows the same setup as other aap-juce ports, but has not yet been
   verified against FableSynth's editors (popup menus, the wavetable editor,
