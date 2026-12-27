@@ -2,7 +2,7 @@
 
 It is [georgi/fablesynth](https://github.com/georgi/fablesynth) (the JUCE
 build under `juce/`) ported to
-[AAP (Audio Plugins For Android)](https://github.com/atsushieno/aap-core),
+[AAP (AOSP Audio Plugins)](https://github.com/atsushieno/aap-core),
 using [aap-juce](https://github.com/atsushieno/aap-juce).
 
 fablesynth's `juce/CMakeLists.txt` builds four JUCE plugins from one source
